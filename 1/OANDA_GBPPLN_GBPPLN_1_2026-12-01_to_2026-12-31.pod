@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_GBPPLN_GBPPLN_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_GBPPLN_GBPPLN_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 10848,
+  "row_count": 12351,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 93
   },
   "last_candle": {
-    "time": 1796917620,
-    "Time": "2026-12-10T15:47:00.000000000Z",
-    "open": 5.36636,
-    "high": 5.3676,
-    "low": 5.36636,
-    "close": 5.36672,
-    "volume": 41
+    "time": 1797008460,
+    "Time": "2026-12-11T17:01:00.000000000Z",
+    "open": 5.3499,
+    "high": 5.34992,
+    "low": 5.3493,
+    "close": 5.34934,
+    "volume": 77
   },
   "csv_file": "OANDA_GBPPLN_GBPPLN_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 10848,
+  "csv_row_count": 12351,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 93
   },
   "csv_last_candle": {
-    "time": 1796917620,
-    "Time": "2026-12-10T15:47:00.000000000Z",
-    "open": 5.36636,
-    "high": 5.3676,
-    "low": 5.36636,
-    "close": 5.36672,
-    "volume": 41
+    "time": 1797008460,
+    "Time": "2026-12-11T17:01:00.000000000Z",
+    "open": 5.3499,
+    "high": 5.34992,
+    "low": 5.3493,
+    "close": 5.34934,
+    "volume": 77
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-10T15:48:42.000000000Z",
-  "generated_at": "2026-12-10T15:48:42.000000000Z",
+  "verified_at": "2026-12-11T17:02:44.000000000Z",
+  "generated_at": "2026-12-11T17:02:44.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-09T13:01:00Z",
-        "to": "2026-12-10T15:48:00Z",
+        "from": "2026-12-10T15:42:00Z",
+        "to": "2026-12-11T17:02:00Z",
         "code": 200,
         "msg": "OK"
       }
